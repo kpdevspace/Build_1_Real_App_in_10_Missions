@@ -23,4 +23,4 @@
 9. Notifications & Deadline Alerts
 10. Polish + Demo Day
 
-> ชุดนี้ปล่อยพร้อมใช้งานแล้วสำหรับ Mission 1-6
+> ชุดนี้ปล่อยพร้อมใช้งานครบ Mission 1-10
