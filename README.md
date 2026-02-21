@@ -26,3 +26,40 @@
 10. Polish + Demo Day
 
 > ชุดนี้ปล่อยพร้อมใช้งานครบ Mission 1-10
+
+## การติดตั้งและเริ่มใช้งาน
+
+### 1) ใช้งานแบบเอกสาร + webapp (อ่านหลักสูตรเร็ว)
+รันจากโฟลเดอร์ `workspace`:
+
+```bash
+python -m http.server 8000
+```
+
+แล้วเปิด:
+
+```text
+http://localhost:8000/SwiftUI/Build_1_Real_App_in_10_Missions/webapp/
+```
+
+### 2) ใช้งานแบบระบบ e-learning (Full Mission Platform)
+รันจากโฟลเดอร์ `platform`:
+
+```bash
+cd SwiftUI/Build_1_Real_App_in_10_Missions/platform
+node server.js
+```
+
+แล้วเปิด:
+
+```text
+http://localhost:8787
+```
+
+บัญชีทดลอง:
+- ครู: `teacher / 1234`
+- นักเรียน: `student01 / 1234`
+
+## หมายเหตุสำหรับการต่อยอด
+- ฝั่ง `webapp/` เหมาะกับเปิดสอนและเข้าถึงเอกสารอย่างรวดเร็ว
+- ฝั่ง `platform/` คือ MVP สำหรับต่อยอดเป็นระบบจริง (ส่งงาน/แดชบอร์ดครู/API)
