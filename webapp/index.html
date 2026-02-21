@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ศูนย์การเรียนรู้ SwiftUI 10 Missions</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <p class="eyebrow">ศูนย์การเรียนรู้</p>
+          <h1>SwiftUI 10 Missions</h1>
+          <p class="subtitle">รวมเอกสารครูและภารกิจทั้งหมดในที่เดียว</p>
+        </div>
+
+        <div class="search">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="ค้นหาใบงาน / คู่มือ / rubric"
+            autocomplete="off"
+          />
+          <button id="clearSearch" class="clear-btn" type="button" aria-label="ล้างการค้นหา">
+            ✕
+          </button>
+        </div>
+
+        <div class="progress" id="progressSummary">ความคืบหน้า: 0 / 10 ภารกิจ</div>
+
+        <nav id="sidebarContent" class="sidebar-content" aria-label="รายการบทเรียน"></nav>
+      </aside>
+
+      <main class="main">
+        <header class="main-header">
+          <div>
+            <h2 id="contentTitle">ยินดีต้อนรับ</h2>
+            <p id="contentMeta">เลือกเอกสารจากแถบด้านซ้ายเพื่อเริ่มอ่าน</p>
+          </div>
+          <div class="tips">
+            <span>💡 ใช้ช่องค้นหาเพื่อกรองเนื้อหา</span>
+          </div>
+        </header>
+
+        <section id="content" class="content">
+          <div class="empty-state">
+            <h3>พร้อมเริ่มสอนแล้วใช่ไหม?</h3>
+            <p>
+              เลือกภารกิจหรือเอกสารจากเมนูด้านซ้าย ระบบจะโหลดไฟล์ Markdown, CSV
+              หรือข้อความจากชุดหลักสูตรทันที
+            </p>
+            <ul>
+              <li>ติ๊กความคืบหน้าเพื่อบันทึกในเครื่องของคุณ</li>
+              <li>เปิดอ่าน rubric หรือ checklist ได้ในคลิกเดียว</li>
+              <li>เหมาะกับการใช้ในห้องเรียนหรือเตรียมสอนล่วงหน้า</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
