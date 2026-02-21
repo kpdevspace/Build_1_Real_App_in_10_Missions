@@ -39,7 +39,7 @@ python -m http.server 8000
 แล้วเปิด:
 
 ```text
-http://localhost:8000/SwiftUI/Build_1_Real_App_in_10_Missions/webapp/
+http://localhost:8000/
 ```
 
 ### 2) ใช้งานแบบระบบ e-learning (Full Mission Platform)
